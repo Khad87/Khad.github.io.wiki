@@ -1,17 +1,17 @@
 # Overview of my skillset
-I am a seasoned technical writer and documentation lead. I have created instructional manuals, quick start guides, articles, Release Notes, and more. When developing content, I analyze the target audience. I can write highly technical content or simplified end user content depending on the needs of the target audience.
+I am a seasoned technical writer and documentation lead. I have created instructional manuals, quick start guides, articles, online help, release notes, and more. I take the initiative to test products, learn about new features, and find the information I need. I make sure I thoroughly understand the content I am documenting.
 
-I take the initiative to test products, learn about new features, and find the information I need. I make sure I thoroughly understand the content before documenting it. 
+When developing content, I analyze the target audience and create user-centric content that meets their needs. I can write highly technical content or simplified end user content depending on the needs of the target audience.
 
-As a documentation lead, I managed various complex projects, often with tight deadlines. For example, I have handled projects where I had to publish documentation for customers every two to three weeks. I thrive in a fast-paced environment.
+As a documentation lead, I led teams of writers and managed various complex projects, often with tight deadlines. For example, I have handled continuous delivery programs where I had to publish documentation for customers every two to three weeks.
 
-My resume is available on my [LinkedIn profile](https://www.linkedin.com/in/khad-a-936aa81b/).
+You can find recommendations on my [LinkedIn profile](https://www.linkedin.com/in/khad-a-936aa81b/).
 
 ***
 # Work samples
 
 ## Article
-Attached is a PDF version of a short article I created for a cloud program. Articles provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of the documentation content. With articles, users can quickly get the key information they need to get their job done without searching through extensive documentation.
+Attached is a PDF version of a short article I created for a cloud program. Articles provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of documentation content. With articles, users can quickly get the key information they need to get their job done without searching through extensive documentation.
 
 [Article: Working with Direct Digital and Audio Calls in Avaya Spaces](https://github.com/user-attachments/files/17836587/Article_working_with_direct_digital_and_audio_calls_in_avaya_spaces.pdf)
 
