@@ -28,5 +28,5 @@ Attached is an example of a document where I made significant changes. When I to
 [Upgrading Avaya CMS R21.x](https://github.com/user-attachments/files/17836725/R21_UpgradingAvayaCMS.pdf)
 
 # Professional blog
-Check out my blog: https://khada2005.wixsite.com/my-site-1. Watch for posts about technical writing, audience analysis, and more.
+Check out my [blog](https://khada2005.wixsite.com/my-site-1). Watch for posts about technical writing, audience analysis, and more.
 
