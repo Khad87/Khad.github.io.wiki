@@ -1,7 +1,7 @@
 # Overview of my skillset
-I am a seasoned technical writer and documentation lead. I have created instructional manuals, quick start guides, articles, online help, release notes, and more. I take the initiative to test products, learn about new features, and find the information I need. I make sure I thoroughly understand the content I am documenting.
+I am a seasoned documentation professional and project lead. I have created instructional manuals, quick start guides, articles, online help, release notes, and more. I take the initiative to test products, learn about new features, and find the information I need. I make sure I thoroughly understand the content I am documenting.
 
-When developing content, I analyze the target audience and create user-centric content that meets their needs. I can write highly technical content or simplified end user content depending on the needs of the target audience.
+When developing content, I analyze the target audience and create user-centric content that meets their needs, with the goal of increasing user engagement. I can write highly technical content or simplified end user content depending on the needs of the target audience.
 
 As a documentation lead, I led teams of writers and managed various complex projects, often with tight deadlines. For example, I have handled continuous delivery programs where I had to publish documentation for customers every two to three weeks.
 
