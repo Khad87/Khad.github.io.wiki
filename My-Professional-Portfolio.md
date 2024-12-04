@@ -1,5 +1,5 @@
 # Overview of my skillset
-I am a seasoned documentation professional and project lead. I have created instructional manuals, quick start guides, articles, online help, release notes, and more. I take the initiative to test products, learn about new features, and find the information I need. I make sure I thoroughly understand the content I am documenting.
+I am a seasoned documentation professional and project lead. I have created instructional manuals, quick start guides, articles, online help, video scripts, release notes, training presentations, and more. I take the initiative to test products, learn about new features, and find the information I need. I make sure I thoroughly understand the content I am documenting.
 
 When developing content, I analyze the target audience and create user-centric content that meets their needs, with the goal of increasing user engagement. I can write highly technical content or simplified end user content depending on the needs of the target audience.
 
@@ -8,7 +8,7 @@ As a documentation lead, I led teams of writers and managed various complex proj
 You can find recommendations on my [LinkedIn profile](https://www.linkedin.com/in/khad-a-936aa81b/).
 
 ***
-# Work samples
+# Technical writing work samples
 
 ## Article
 Attached is a PDF version of a short article I created for a cloud program. Articles provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of documentation content. With articles, users can quickly get the key information they need to get their job done without searching through extensive documentation.
@@ -24,3 +24,4 @@ The previous section contains an example of an article for Avaya Spaces. Attache
 Attached is an example of a document where I made significant changes. When I took over the project, the documentation was in a state of disrepair and was full of outdated content. I tested all the content and rewrote a lot of it.
 
 [Upgrading Avaya CMS R21.x](https://github.com/user-attachments/files/17836725/R21_UpgradingAvayaCMS.pdf)
+
