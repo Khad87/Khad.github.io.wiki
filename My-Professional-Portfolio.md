@@ -7,6 +7,8 @@ As a documentation lead, I led teams of writers and managed various complex proj
 
 You can find recommendations on my [LinkedIn profile](https://www.linkedin.com/in/khad-a-936aa81b/).
 
+Below you can find technical writing samples in PDF format and a link to my professional blog.
+
 ***
 # Technical writing work samples
 
@@ -24,4 +26,7 @@ The previous section contains an example of an article for Avaya Spaces. Attache
 Attached is an example of a document where I made significant changes. When I took over the project, the documentation was in a state of disrepair and was full of outdated content. I tested all the content and rewrote a lot of it.
 
 [Upgrading Avaya CMS R21.x](https://github.com/user-attachments/files/17836725/R21_UpgradingAvayaCMS.pdf)
+
+# Professional blog
+Check out my blog: https://khada2005.wixsite.com/my-site-1. Watch for posts about technical writing, audience analysis, and more.
 
