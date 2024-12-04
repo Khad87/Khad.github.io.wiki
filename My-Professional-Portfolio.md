@@ -7,11 +7,12 @@ As a documentation lead, I led teams of writers and managed various complex proj
 
 You can find recommendations on my [LinkedIn profile](https://www.linkedin.com/in/khad-a-936aa81b/).
 
-Below you can find technical writing samples in PDF format and a link to my professional blog.
-
+Below you can find a link to my professional blog and technical writing samples in PDF format.
 ***
-# Technical writing work samples
+# Professional blog
+Check out my [blog](https://khada2005.wixsite.com/my-site-1). Watch for posts about technical writing, audience analysis, and more.
 
+# Technical writing work samples
 ## Article
 Attached is a PDF version of a short article I created for a cloud program. Articles provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of documentation content. With articles, users can quickly get the key information they need to get their job done without searching through extensive documentation.
 
@@ -27,6 +28,5 @@ Attached is an example of a document where I made significant changes. When I to
 
 [Upgrading Avaya CMS R21.x](https://github.com/user-attachments/files/17836725/R21_UpgradingAvayaCMS.pdf)
 
-# Professional blog
-Check out my [blog](https://khada2005.wixsite.com/my-site-1). Watch for posts about technical writing, audience analysis, and more.
+
 
