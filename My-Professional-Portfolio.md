@@ -7,7 +7,8 @@ As a documentation lead, I led teams of writers and managed various complex proj
 
 You can find recommendations on my [LinkedIn profile](https://www.linkedin.com/in/khad-a-936aa81b/).
 
-Below you can find a link to my professional blog and technical writing samples in PDF format.
+Below you can find a link to my professional blog and technical writing samples in PDF format. Note that I am using PDFs to ensure that the samples remain unaltered and showcase my original work.
+
 ***
 # Professional blog
 Check out my [blog](https://khada2005.wixsite.com/my-site-1). Watch for posts about technical writing, audience analysis, and more.
