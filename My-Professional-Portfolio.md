@@ -27,7 +27,7 @@ The previous section contains an example of an article for Avaya Spaces. Attache
 ## Revised technical content
 Attached is an example of a document where I made significant changes. When I took over the project, the documentation was in a state of disrepair and was full of outdated content. I tested all the content and rewrote a lot of it.
 
-[Upgrading Avaya CMS R21.x](https://github.com/user-attachments/files/17836725/R21_UpgradingAvayaCMS.pdf)
+[Upgrading Avaya CMS R21.x](https://github.com/user-attachments/files/18187860/R21_UpgradingAvayaCMS.pdf)
 
 
 
