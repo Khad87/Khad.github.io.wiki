@@ -29,5 +29,11 @@ Attached is an example of a document where I made significant changes. When I to
 
 [Upgrading Avaya CMS R21.x](https://github.com/user-attachments/files/18187860/R21_UpgradingAvayaCMS.pdf)
 
+## API configuration extract
+Attached is a short extract from a larger user guide for the Avaya Conversational Intelligence cloud-based solution, which includes content for a more technical audience. I co-authored the document with a colleague. This extract highlights my knowledge of APIs and developer-facing content.
+
+[API configuration chapter for Avaya Conversational Intelligence](https://github.com/user-attachments/files/18203319/API.Configuration.chapter_Using.Avaya.Conversational.Intelligence.pdf)
+
+
 
 
