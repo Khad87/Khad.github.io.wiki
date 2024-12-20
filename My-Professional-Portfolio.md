@@ -31,7 +31,8 @@ Attached is an example of a document where I made significant changes. When I to
 
 ## Containerized solution overview
 Attached is a technical solution overview for the Powered by IP Office (Containerized) solution, which leverages containers and is hosted on the Google Cloud Platform. I authored this document and worked on it throughout the product lifecycle.
-[Powered By Avaya IP Office(Containerized) Solution Overview](https://github.com/user-attachments/files/18215252/PoweredByAvayaIPOffice.Containerized.SolutionOverview.pdf)
+
+[Powered By Avaya IP Office (Containerized) Solution Overview](https://github.com/user-attachments/files/18215252/PoweredByAvayaIPOffice.Containerized.SolutionOverview.pdf)
 
 ## API configuration extract
 Attached is a short extract from a larger user guide for the Avaya Conversational Intelligence cloud-based solution, which includes content for a more technical audience. I co-authored the document with a colleague. This extract highlights my knowledge of APIs and developer-facing content.
