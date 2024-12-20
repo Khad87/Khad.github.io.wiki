@@ -24,21 +24,25 @@ The previous section contains an example of an article for Avaya Spaces. Attache
 
 [Using Avaya Spaces](https://github.com/user-attachments/files/17836679/Using.Avaya.Spaces_March.2024.GA.pdf)
 
-## Revised technical content
-Attached is an example of a document where I made significant changes. When I took over the project, the documentation was in a state of disrepair and was full of outdated content. I tested all the content and rewrote a lot of it.
-
-[Upgrading Avaya CMS R21.x](https://github.com/user-attachments/files/18187860/R21_UpgradingAvayaCMS.pdf)
-
 ## Containerized solution overview
 Attached is a technical solution overview for the Powered by IP Office (Containerized) solution, which leverages containers and is hosted on the Google Cloud Platform. I authored this document and worked on it throughout the product lifecycle.
 
 [Powered By Avaya IP Office (Containerized) Solution Overview](https://github.com/user-attachments/files/18215252/PoweredByAvayaIPOffice.Containerized.SolutionOverview.pdf)
+
+## Amazon Web Services deployment
+Attached is a deployment document that describes how to install and configure Avaya Breeze on Amazon Web Services. 
+
+[Deploying Avaya Breeze platform on Amazon Web Services for Avaya Aura](https://github.com/user-attachments/files/18215836/R3.8_DeployingAvayaBreezeonAmazonWebServicesforAvayaAura.pdf)
 
 ## API configuration extract
 Attached is a short extract from a larger user guide for the Avaya Conversational Intelligence cloud-based solution, which includes content for a more technical audience. I co-authored the document with a colleague. This extract highlights my knowledge of APIs and developer-facing content.
 
 [API configuration chapter for Avaya Conversational Intelligence](https://github.com/user-attachments/files/18203319/API.Configuration.chapter_Using.Avaya.Conversational.Intelligence.pdf)
 
+## Revised technical content
+Attached are examples of two documents where I made significant changes. When I took over the project, the documentation was in a state of disrepair and was full of outdated content. I tested all the content and rewrote a lot of it. I also added new feature content.
 
+[Upgrading Avaya CMS](https://github.com/user-attachments/files/18187860/R21_UpgradingAvayaCMS.pdf)
 
+[Avaya CMS High Availability Connectivity, Upgrade, andAdministration](https://github.com/user-attachments/files/18215893/R21_AvayaCMSHighAvailabilityConnectivityUpgradeandAdministration.pdf)
 
