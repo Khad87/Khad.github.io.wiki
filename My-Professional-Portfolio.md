@@ -7,7 +7,7 @@ As a documentation lead, I led teams of writers and managed various complex proj
 
 You can find recommendations on my [LinkedIn profile](https://www.linkedin.com/in/khad-a-936aa81b/).
 
-Below you can find a link to my professional blog and technical writing samples in PDF format. Note that I am using PDFs to ensure that the samples remain unaltered and showcase my original work.
+Below you can find a link to my professional blog and technical writing samples in PDF format. Note that I am using PDFs to ensure that the samples remain unaltered.
 
 ***
 # Professional blog
@@ -25,12 +25,12 @@ The previous section contains an example of an article for Avaya Spaces. Attache
 [Using Avaya Spaces](https://github.com/user-attachments/files/17836679/Using.Avaya.Spaces_March.2024.GA.pdf)
 
 ## Containerized solution overview
-Attached is a technical solution overview for the Powered by IP Office (Containerized) solution, which leverages containers and is hosted on the Google Cloud Platform. I authored this document and worked on it throughout the product lifecycle.
+Attached is a technical solution overview for the Powered by IP Office (Containerized) solution, which leverages containers and is hosted on Google Cloud Platform. I authored this document and worked on it throughout the product lifecycle.
 
 [Powered By Avaya IP Office (Containerized) Solution Overview](https://github.com/user-attachments/files/18215252/PoweredByAvayaIPOffice.Containerized.SolutionOverview.pdf)
 
 ## Amazon Web Services deployment
-Attached is a deployment document that describes how to install and configure Avaya Breeze on Amazon Web Services. 
+Attached is a deployment document that describes how to install and configure Avaya Breeze on Amazon Web Services. I made significant contributions to this document.
 
 [Deploying Avaya Breeze platform on Amazon Web Services for Avaya Aura](https://github.com/user-attachments/files/18215836/R3.8_DeployingAvayaBreezeonAmazonWebServicesforAvayaAura.pdf)
 
