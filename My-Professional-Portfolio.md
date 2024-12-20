@@ -44,5 +44,5 @@ Attached are examples of two documents where I made significant changes. When I 
 
 [Upgrading Avaya CMS](https://github.com/user-attachments/files/18187860/R21_UpgradingAvayaCMS.pdf)
 
-[Avaya CMS High Availability Connectivity, Upgrade, andAdministration](https://github.com/user-attachments/files/18215893/R21_AvayaCMSHighAvailabilityConnectivityUpgradeandAdministration.pdf)
+[Avaya CMS High Availability Connectivity, Upgrade, and Administration](https://github.com/user-attachments/files/18215893/R21_AvayaCMSHighAvailabilityConnectivityUpgradeandAdministration.pdf)
 
