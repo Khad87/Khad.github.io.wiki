@@ -20,9 +20,16 @@ Attached is a PDF version of a short article I created for a cloud program. Arti
 [Article: Working with Direct Digital and Audio Calls in Avaya Spaces](https://github.com/user-attachments/files/17836587/Article_working_with_direct_digital_and_audio_calls_in_avaya_spaces.pdf)
 
 ## User guide example
-The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide. This is an example of simplified end user content. I created this document from scratch and authored most of the content in it.
+The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide. This is an example of simplified end user content.
 
 [Using Avaya Spaces](https://github.com/user-attachments/files/17836679/Using.Avaya.Spaces_March.2024.GA.pdf)
+
+## CRM integration content
+Attached are two CRM integration documents for the Avaya Experience Platform (On-Prem + Connect) program. One is a user guide and the other is an administration guide. I created these documents from scratch and authored most of the content in them.
+
+[Using Avaya Workspaces for CRM with Avaya Experience Platform™ (On-Prem + Connect)](https://github.com/user-attachments/files/18232569/Using.Avaya.Workspaces.for.CRM.with.Avaya.Experience.Platform.Connect.pdf)
+
+[Administering Avaya Workspaces for CRM with Avaya Experience Platform™ (On-Prem + Connect)](https://github.com/user-attachments/files/18232587/Administering.Avaya.Workspaces.for.CRM.with.Avaya.Experience.Platform.Connect.pdf)
 
 ## Containerized solution overview
 Attached is a technical solution overview for the Powered by IP Office (Containerized) solution, which leverages containers and is hosted on Google Cloud Platform. I authored this document and worked on it throughout the product lifecycle.
