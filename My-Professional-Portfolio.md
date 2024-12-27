@@ -20,7 +20,7 @@ Attached is a PDF version of a short article I created for a cloud program. Arti
 [Article: Working with Direct Digital and Audio Calls in Avaya Spaces](https://github.com/user-attachments/files/17836587/Article_working_with_direct_digital_and_audio_calls_in_avaya_spaces.pdf)
 
 ## User guide example
-The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide. This is an example of simplified end user content.
+The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide. This is an example of simplified end user content. I created this document from scratch and authored most of the content in it. 
 
 [Using Avaya Spaces](https://github.com/user-attachments/files/17836679/Using.Avaya.Spaces_March.2024.GA.pdf)
 
