@@ -15,17 +15,19 @@ Check out my [blog](https://khada2005.wixsite.com/my-site-1). Watch for posts ab
 
 # Technical writing work samples
 ## Article
-Attached is a PDF version of a short article I created for a cloud program. Articles provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of documentation content. With articles, users can quickly get the key information they need to get their job done without searching through extensive documentation.
+Attached is a PDF version of a short article I created for a cloud program. Articles use a less formal writing style and provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of documentation content. With articles, users can quickly get the key information they need to get their job done without searching through extensive documentation.
+
+I used SnagIt to design and modify most of the images in the article and to edit text in the images. I removed all pictures and contact information of real people. I used Unsplash to replace pictures of real people with stock images.
 
 [Article: Working with Direct Digital and Audio Calls in Avaya Spaces](https://github.com/user-attachments/files/17836587/Article_working_with_direct_digital_and_audio_calls_in_avaya_spaces.pdf)
 
 ## User guide example
-The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide. This is an example of simplified end user content. I created this document from scratch and authored most of the content in it. 
+The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide, which reuses some content from articles and also includes images showing the user interface. This is an example of simplified end user content. I created this document from scratch and authored most of the content in it. 
 
 [Using Avaya Spaces](https://github.com/user-attachments/files/17836679/Using.Avaya.Spaces_March.2024.GA.pdf)
 
 ## CRM integration content
-Attached are two CRM integration documents for the Avaya Experience Platform (On-Prem + Connect) program. One is a user guide and the other is an administration guide. I created these documents from scratch and authored most of the content in them.
+Attached are two CRM integration documents for the Avaya Experience Platform (On-Prem + Connect) program. One is a user guide and the other is an administration guide. I created these documents from scratch. Other people contributed to these documents in future releases, but I authored most of the content in them.
 
 [Using Avaya Workspaces for CRM with Avaya Experience Platform™ (On-Prem + Connect)](https://github.com/user-attachments/files/18232569/Using.Avaya.Workspaces.for.CRM.with.Avaya.Experience.Platform.Connect.pdf)
 
