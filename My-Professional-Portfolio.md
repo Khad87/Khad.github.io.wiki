@@ -1,5 +1,5 @@
 # Overview of my skillset
-I am a seasoned documentation professional and project lead. I have created instructional manuals, quick start guides, articles, online help, video scripts, release notes, training presentations, and more. I take the initiative to test products, learn about new features, and find the information I need. I make sure I thoroughly understand the content I am documenting.
+I am a seasoned documentation professional and project lead. I have created instructional manuals, quick start guides, articles, online help, video scripts, release notes, training presentations, and more. I take the initiative to test products, learn about new features, and conduct research. I make sure I thoroughly understand the content I am documenting.
 
 When developing content, I analyze the target audience and create user-centric content that meets their needs. I can write highly technical content or simplified end user content depending on the needs of the target audience.
 
@@ -15,7 +15,7 @@ Check out my [blog](https://khada2005.wixsite.com/my-site-1). Watch for posts ab
 
 # Technical writing work samples
 ## Article
-Attached is a PDF version of a short article I created for a cloud program. Articles use a less formal writing style and provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of documentation content. With articles, users can quickly get the key information they need to get their job done without searching through extensive documentation.
+Attached is a PDF version of a short article I created for a cloud program. Articles use a less formal writing style and provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of documentation content. With articles, users can quickly get the key information they need without searching through extensive documentation.
 
 I used SnagIt to design and modify most of the images in the article and to edit text in the images. I removed all pictures and contact information of real people. I used Unsplash to replace pictures of real people with stock images.
 
@@ -49,7 +49,7 @@ Attached is a short extract from a larger user guide for the Avaya Conversationa
 [API configuration chapter for Avaya Conversational Intelligence](https://github.com/user-attachments/files/18203319/API.Configuration.chapter_Using.Avaya.Conversational.Intelligence.pdf)
 
 ## Revised technical content
-Attached are examples of two documents where I made significant changes. When I took over the project, the documentation was in a state of disrepair and was full of outdated content. I tested all the content and rewrote a lot of it. I also added new feature content.
+Attached are examples of two documents where I made significant changes. When I took over the project, the documentation was in a state of disrepair and was full of outdated content. I tested all the content and rewrote a lot of it, while also adding new feature content.
 
 [Upgrading Avaya CMS](https://github.com/user-attachments/files/18187860/R21_UpgradingAvayaCMS.pdf)
 
