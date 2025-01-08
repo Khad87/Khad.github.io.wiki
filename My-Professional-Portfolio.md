@@ -1,5 +1,5 @@
 # Overview of my skillset
-I am a seasoned documentation professional and project lead. I have created instructional manuals, quick start guides, articles, online help, video scripts, release notes, training presentations, and more. I take the initiative to test products, learn about new features, and conduct research. I make sure I thoroughly understand the content I am documenting.
+I am a seasoned documentation professional and project lead. I have created overview and reference configuration documents, instructional manuals, troubleshooting guides, quick start guides, articles, online help, release notes, developer-facing content, and more. I take the initiative to test products, learn about new features, and conduct research. I make sure I thoroughly understand the content I am documenting.
 
 When developing content, I analyze the target audience and create user-centric content that meets their needs. I can write highly technical content or simplified end user content depending on the needs of the target audience.
 
