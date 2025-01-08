@@ -34,11 +34,16 @@ Attached are two CRM integration documents for the Avaya Experience Platform (On
 [Administering Avaya Workspaces for CRM with Avaya Experience Platform™ (On-Prem + Connect)](https://github.com/user-attachments/files/18232587/Administering.Avaya.Workspaces.for.CRM.with.Avaya.Experience.Platform.Connect.pdf)
 
 ## Containerized solution overview
-Attached is a technical solution overview for the Powered by IP Office (Containerized) solution, which leverages containers and is hosted on Google Cloud Platform. I authored this document and worked on it throughout the product lifecycle.
+Attached is a technical solution overview for the Powered by IP Office (Containerized) solution, which leverages containers and is hosted on Google Cloud Platform. I authored this document and maintained it throughout the product lifecycle.
 
 [Powered By Avaya IP Office (Containerized) Solution Overview](https://github.com/user-attachments/files/18215252/PoweredByAvayaIPOffice.Containerized.SolutionOverview.pdf)
 
-## Amazon Web Services deployment
+## Virtualized cloud deployment 
+The Powered by Avaya IP Office (Virtualized) solution is related to the Containerized solution example above. With the Virtualized solution, Business Partners or providers host product instances in their data center. I authored this deployment guide and maintained it throughout the product lifecycle.
+ 
+[Deploying Powered by Avaya IP Office (Virtualized) for Business Partners](https://github.com/user-attachments/files/18351301/R3.0.4_DeployingPoweredbyAvayaIPOffice.Virtualized.forBusinessPartners.pdf)
+
+## Deployment on Amazon Web Services 
 Attached is a deployment document that describes how to install and configure Avaya Breeze on Amazon Web Services. I made significant contributions to this document.
 
 [Deploying Avaya Breeze platform on Amazon Web Services for Avaya Aura](https://github.com/user-attachments/files/18215836/R3.8_DeployingAvayaBreezeonAmazonWebServicesforAvayaAura.pdf)
