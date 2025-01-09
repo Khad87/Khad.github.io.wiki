@@ -22,7 +22,9 @@ I used SnagIt to design and modify most of the images in the article and to edit
 [Article: Working with Direct Digital and Audio Calls in Avaya Spaces](https://github.com/user-attachments/files/17836587/Article_working_with_direct_digital_and_audio_calls_in_avaya_spaces.pdf)
 
 ## User guide example
-The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide, which reuses some content from articles and also includes images showing the user interface. This is an example of simplified end user content. I created this document from scratch and authored most of the content in it. 
+The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide, which reuses some content from articles and also includes images showing the user interface. This is an example of simplified end user content. I created this document from scratch and authored most of the content in it.
+
+Note that the content for this program is no longer on the Avaya Documentation Center website, so the video links included in this PDF no longer work. 
 
 [Using Avaya Spaces](https://github.com/user-attachments/files/17836679/Using.Avaya.Spaces_March.2024.GA.pdf)
 
