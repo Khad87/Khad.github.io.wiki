@@ -1,5 +1,5 @@
 # Overview of my skillset
-I am a seasoned documentation professional, project manager, and team lead. I have created overview and reference configuration documents, instructional manuals, troubleshooting guides, quick start guides, articles, online help, release notes, developer-facing content, and more. I take the initiative to test products, learn about new features, and conduct research. I make sure I thoroughly understand the content I am documenting.
+I am a seasoned documentation professional, project manager, and team lead. I have created overview and reference configuration documents, instructional manuals, troubleshooting guides, quick start guides, articles, video scripts, online help, release notes, developer-facing content, and more. I take the initiative to test products, learn about new features, and conduct research. I make sure I thoroughly understand the content I am documenting.
 
 When developing content, I analyze the target audience and create user-centric content that meets their needs. I can write highly technical content or simplified end user content depending on the needs of the target audience.
 
@@ -24,7 +24,7 @@ I used SnagIt to design and modify most of the images in the article. I replaced
 ## User guide example
 The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide, which reuses some content from articles and also includes images showing the user interface. This is an example of simplified end user content. I created this document from scratch and authored most of the content in it.
 
-Note that the content for this program is no longer on the Avaya Documentation Center website, so the video links included in this PDF no longer work. 
+Note that the content for this program is no longer on the Avaya Documentation Center web portal, so the video links included in this PDF no longer work. 
 
 [Using Avaya Spaces](https://github.com/user-attachments/files/17836679/Using.Avaya.Spaces_March.2024.GA.pdf)
 
@@ -56,7 +56,7 @@ Attached is a short extract from a larger user guide for the Avaya Conversationa
 [API configuration chapter for Avaya Conversational Intelligence](https://github.com/user-attachments/files/18203319/API.Configuration.chapter_Using.Avaya.Conversational.Intelligence.pdf)
 
 ## Revised technical content
-Attached are examples of two documents where I made significant changes. When I took over the project, the documentation was in a state of disrepair and was full of outdated content. I tested all the content and rewrote a lot of it, while also adding new feature content.
+Attached are examples of two documents where I made significant changes. When I took over the project, the documentation was in a state of disrepair and was full of outdated content. I tested all the content and rewrote a lot of it, while also adding information about new functionality.
 
 [Upgrading Avaya CMS](https://github.com/user-attachments/files/18187860/R21_UpgradingAvayaCMS.pdf)
 
