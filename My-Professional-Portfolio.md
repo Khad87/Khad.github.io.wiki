@@ -17,7 +17,7 @@ My [blog](https://khada2005.wixsite.com/my-site-1) contains an article about AI 
 ## Article
 Attached is a PDF version of a short article I created for a cloud program. Articles use a less formal writing style and provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of documentation content. With articles, users can quickly get the key information they need without searching through extensive documentation.
 
-I used SnagIt to design and modify most of the images in the article. I replaced pictures of real people with stock images.
+I used Snagit to design and modify most of the images in the article. I replaced pictures of real people with stock images.
 
 [Article: Working with Direct Digital and Audio Calls in Avaya Spaces](https://github.com/user-attachments/files/17836587/Article_working_with_direct_digital_and_audio_calls_in_avaya_spaces.pdf)
 
