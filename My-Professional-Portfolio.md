@@ -14,6 +14,8 @@ Below you can find a link to my professional blog and technical writing samples 
 My [blog](https://khada2005.wixsite.com/my-site-1) contains an article about AI and insights about technical writing, audience analysis, project management, and more. The blog uses a conversational writing style. I created it to share knowledge and insights with other professionals.
 
 # Technical writing work samples
+My technical writing samples include end user content and highly technical content. I have included full documents and an API configuration extract to showcase the breadth of my technical writing skillset.
+
 ## Article
 Attached is a PDF version of a short article I created for a cloud program. Articles use a less formal writing style and provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of documentation content. With articles, users can quickly get the key information they need without searching through extensive documentation.
 
@@ -22,7 +24,7 @@ I used Snagit to design and modify most of the images in the article. I replaced
 [Article: Working with Direct Digital and Audio Calls in Avaya Spaces](https://github.com/user-attachments/files/17836587/Article_working_with_direct_digital_and_audio_calls_in_avaya_spaces.pdf)
 
 ## User guide example
-The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide, which reuses some content from articles and also includes images showing the user interface. This is an example of simplified end user content. I created this document from scratch and authored most of the content in it.
+The previous section contains an example of an article for Avaya Spaces. Attached is the complete user guide, which reuses some content from articles and also includes images showing the user interface. This is an example of end user content. I created this document from scratch and authored most of the content in it.
 
 Note that the content for this program is no longer on the Avaya Documentation Center web portal, so the video links included in this PDF no longer work. 
 
