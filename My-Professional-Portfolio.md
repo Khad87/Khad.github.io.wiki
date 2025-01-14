@@ -14,7 +14,7 @@ Below you can find a link to my professional blog and technical writing samples 
 My [blog](https://khada2005.wixsite.com/my-site-1) contains an article about AI and insights about technical writing, audience analysis, project management, and more. The blog uses a conversational writing style. I created it to share knowledge and insights with other professionals.
 
 # Technical writing work samples
-My technical writing samples include end user content and highly technical content. I have included full documents and an API configuration extract to showcase the breadth of my technical writing skillset.
+My technical writing samples include end user content and highly technical content. I have included full documents and an API configuration extract to showcase the breadth of my technical writing expertise.
 
 ## Article
 Attached is a PDF version of a short article I created for a cloud program. Articles use a less formal writing style and provide bite-sized chunks of information about a specific user goal or task. According to the Pareto principle, 80% of users need 20% of documentation content. With articles, users can quickly get the key information they need without searching through extensive documentation.
