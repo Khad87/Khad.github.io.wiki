@@ -45,11 +45,6 @@ The Powered by Avaya IP Office (Virtualized) solution is related to the Containe
  
 [Deploying Powered by Avaya IP Office (Virtualized) for Business Partners](https://github.com/user-attachments/files/18351301/R3.0.4_DeployingPoweredbyAvayaIPOffice.Virtualized.forBusinessPartners.pdf)
 
-## Deployment on Amazon Web Services 
-Attached is a deployment document that describes how to install and configure Avaya Breeze on Amazon Web Services. I made significant contributions to this document.
-
-[Deploying Avaya Breeze platform on Amazon Web Services for Avaya Aura](https://github.com/user-attachments/files/18215836/R3.8_DeployingAvayaBreezeonAmazonWebServicesforAvayaAura.pdf)
-
 ## API configuration extract
 Attached is a short extract from a larger user guide for the Avaya Conversational Intelligence cloud-based solution, which includes content for a more technical audience. I co-authored the document with a colleague. This extract highlights my knowledge of APIs and developer-facing content.
 
