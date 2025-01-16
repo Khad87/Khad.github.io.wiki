@@ -1,7 +1,7 @@
 # Overview of my skillset
 I am a seasoned documentation professional, project manager, and team lead. I have created overview and reference configuration documents, instructional manuals, troubleshooting guides, quick start guides, articles, video scripts, online help, release notes, developer-facing content, and more. I take the initiative to test products, learn about new features, and conduct research. I make sure I thoroughly understand the information I am documenting.
 
-When developing content, I analyze the target audience and create user-centric content that meets their needs. I can write highly technical content or simplified end user content depending on the needs of the target audience. Understanding the audience is critical for technical documentation, proposals, white papers, marketing, and UX content.
+When developing content, I analyze the target audience and create user-centric content that meets their needs. I can write highly technical content or simplified end user content depending on the needs of the target audience. Understanding the audience is critical for technical documentation, proposals, white papers, marketing, and UX content. Technical documentation needs to provide information that is appropriate and useful for the target audience. When creating a white paper or persuasive marketing content, I need to connect with users and show that I understand their problems before I can propose a solution. 
 
 As a documentation lead, I led teams of writers and managed various complex projects, often with tight deadlines. For example, I have handled continuous delivery programs where I published documentation for customers every two weeks.
 
@@ -11,7 +11,7 @@ Below you can find a link to my professional blog and technical writing samples 
 
 ***
 # Professional blog
-My [blog](https://khada2005.wixsite.com/my-site-1) contains tech articles and posts about technical writing, audience analysis, project management, and more. The blog uses a conversational writing style. I created it to share knowledge and insights with other professionals.
+My [blog](https://khada2005.wixsite.com/my-site-1) contains tech articles and posts about technical writing, audience analysis, project management, leadership, and more. The blog uses a conversational writing style. I created it to share knowledge and insights with other professionals.
 
 # Technical writing work samples
 My technical writing samples include end user content and highly technical content. I have included full manuals and an API configuration extract. These samples illustrate my expertise with technical documentation, but they do not encompass the full extent of content I have created. In addition to technical documentation, I can also create online content, marketing materials, and more. Note that these technical writing samples use the Avaya writing style, but I can adapt my style as needed.
