@@ -1,7 +1,7 @@
 # Overview of my skillset
 I am a seasoned documentation professional, project manager, and team lead. I have created overview and reference configuration documents, instructional manuals, troubleshooting guides, quick start guides, articles, video scripts, online help, release notes, developer-facing content, and more. I take the initiative to test products, learn about new features, and conduct research. I make sure I thoroughly understand the information I am documenting.
 
-When developing content, I analyze the target audience and create user-centric content that meets their needs. I can write highly technical content or simplified end user content depending on the needs of the target audience.
+When developing content, I analyze the target audience and create user-centric content that meets their needs. I can write highly technical content or simplified end user content depending on the needs of the target audience. Understanding the audience is critical for technical documentation, proposals, white papers, marketing, and UX content.
 
 As a documentation lead, I led teams of writers and managed various complex projects, often with tight deadlines. For example, I have handled continuous delivery programs where I published documentation for customers every two weeks.
 
